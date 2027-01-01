@@ -1,0 +1,15 @@
+
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+.ipynb_checkpoints/
+
+dataset/classification/
+dataset/raw/
+
+dataset/duplicates/evaluation_pairs.csv
+dataset/duplicates/temporal_evaluation_*.csv
+dataset/duplicates/vscode_*.csv
